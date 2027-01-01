@@ -130,6 +130,61 @@ const Projects = () => {
           </div>
         </div>
         <div className="border-solid pl-[20px] pr-[20px] pb-[15px] pt-[15px] border-2 bg-white shadow-xl/20 drop-shadow-xl rounded-3xl transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-115 h-[645px] max-w-[400px] flex flex-col justify-between">
+          <div>
+            <div className="flex justify-center mb-8">
+              <img
+                src="/assets/spelmaninnovationdirectory.png"
+                className="rounded-lg max-h-64"
+              ></img>
+            </div>
+            <div className="min-h-[140px] mt-4">
+              <h3 className="text-4xl mb-6">Spelman Innovation Directory</h3>
+              <p className="text-md mt-4">
+                A full-stack community directory website for the Spelman
+                Innovation Lab where students, faculty, and staff create
+                profiles to showcase their projects to lab visitors.
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-wrap justify-center gap-2 mt-4">
+            <div className="rounded-full bg-[#3bbec2] border-2 px-3 py-1 text-center text-sm inline-flex items-center justify-center">
+              React
+            </div>
+            <div className="rounded-full bg-[#3bbec2] border-2 px-3 py-1 text-center text-sm inline-flex items-center justify-center">
+              TypeScript
+            </div>
+            <div className="rounded-full bg-[#3bbec2] border-2 px-3 py-1 text-center text-sm inline-flex items-center justify-center">
+              Firebase
+            </div>
+          </div>
+          <div className="flex items-center mt-8 gap-16 mb-2 justify-center">
+            <div className="flex items-center">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                className="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                />
+              </svg>
+              <a
+                href="https://directory.spelmaninnovation.org/"
+                className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Website
+              </a>
+            </div>
+          </div>
+        </div>
+        <div className="border-solid pl-[20px] pr-[20px] pb-[15px] pt-[15px] border-2 bg-white shadow-xl/20 drop-shadow-xl rounded-3xl transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-115 h-[645px] max-w-[400px] flex flex-col justify-between">
           <div className="flex justify-center">
             <img
               src="/assets/quizzeroonihome.png"
@@ -178,6 +233,8 @@ const Projects = () => {
               <a
                 href="https://github.com/tdees01/quizzerooni"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Source Code
               </a>
@@ -200,6 +257,8 @@ const Projects = () => {
               <a
                 href="https://drive.google.com/file/d/1knNpWeSUtL2ln8rrz5eTafo81tk0n5PF/view?usp=sharing"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 View Demo
               </a>
@@ -255,6 +314,8 @@ const Projects = () => {
               <a
                 href="https://github.com/tdees01/quizzerooni"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Source Code
               </a>
@@ -277,6 +338,8 @@ const Projects = () => {
               <a
                 href="https://drive.google.com/file/d/1knNpWeSUtL2ln8rrz5eTafo81tk0n5PF/view?usp=sharing"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 View Demo
               </a>
@@ -331,6 +394,8 @@ const Projects = () => {
               <a
                 href="https://drive.google.com/file/d/1ZyMQ8V5d1JQ7VFbtgXSZGjeJTDFNZo7e/view?usp=drive_link"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 View Prototype
               </a>
@@ -386,6 +451,8 @@ const Projects = () => {
               <a
                 href="https://github.com/tdees01/scholarix"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Source Code
               </a>
@@ -408,6 +475,8 @@ const Projects = () => {
               <a
                 href="https://drive.google.com/file/d/1jJqqaW77sfalBNe8qA5LsMb_DbgcU8kS/view?usp=sharing"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 View Demo
               </a>
@@ -458,6 +527,8 @@ const Projects = () => {
               <a
                 href="https://tdees.itch.io/galaxy-gas-n-go"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Play Game
               </a>
@@ -511,6 +582,8 @@ const Projects = () => {
               <a
                 href="https://tdees.itch.io/after-hours"
                 className="text-black hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Play Game
               </a>
